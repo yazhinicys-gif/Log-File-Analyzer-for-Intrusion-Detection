@@ -1,0 +1,9 @@
+
+Nov 27 09:10:21 server sshd: Failed password for admin from 192.168.1.10 port 2234 ssh2
+Nov 27 09:11:15 server sshd: Failed password for admin from 192.168.1.10 port 2235 ssh2
+Nov 27 09:12:30 server sshd: Failed password for root from 192.168.1.10 port 2236 ssh2
+Nov 27 09:13:45 server sshd: Accepted password for user1 from 192.168.1.20 port 2237 ssh2
+Nov 27 09:14:10 server sshd: Failed password for test from 192.168.1.30 port 2238 ssh2
+Nov 27 09:15:25 server sshd: Failed password for admin from 192.168.1.10 port 2239 ssh2
+Nov 27 09:16:40 server sshd: Accepted password for user2 from 192.168.1.40 port 2240 ssh2
+Nov 27 09:17:55 server sshd: Failed password for root from 192.168.1.10 port 2241 ssh2

@@ -1,0 +1,8 @@
+LOG FILE ANALYSIS REPORT
+========================
+Total log entries: 9
+Failed login attempts: 6
+Successful login attempts: 2
+
+Suspicious IP Addresses:
+192.168.1.10 - 5 failed attempts
